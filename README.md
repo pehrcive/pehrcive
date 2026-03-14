@@ -8,8 +8,9 @@ This is the PEHRCIVE repository where you will be able to find the source-code, 
 
 - 🌐 **[Web Demo](https://pehrcive.itch.io/pehrcive)**
 - 📥 **[Download Latest Release (Coming Soon)](#)**
-- 📖 **[Documentation (Coming Soon)](#)**
-
+- 📖 **[User Documentation (Under Development)](https://pehrcive.github.io/pehrcive-user-documentation/)**
+- 📖 **[Software Documentation (Coming Soon)](#)**
+  
 ## **Status**
 
 Currently the project and its documentation are still being developed in preparation for publishing. The only public accessible materials are the builds for Windows (Coming Soon) and a Web demonstration. You can find these in the [Releases](https://github.com/pehrcive/pehrcive/releases) section and [Web Demo](https://pehrcive.itch.io/pehrcive), respectively.
